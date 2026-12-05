@@ -1,0 +1,20 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local SQLite database (runtime state)
+data/*.db
+data/*.sqlite*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
